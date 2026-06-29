@@ -17,8 +17,8 @@ export function Slide10AnviCase() {
     {
       phase: "Generation",
       items: [
-        "ComfyUI workflow with IP-Adapter for character consistency",
-        "ControlNet depth + open-pose for blocking control",
+        "GPT2, Nano Banana, and Grok Imagine for ideation, frame generation, and consistency passes",
+        "Reference-led generation with locked character sheets and style-control discipline",
         "Batch generation: 24 variants per shot, scored against art direction",
         "Runway + Kling for motion; Seedance for multi-shot continuity",
       ],

@@ -15,6 +15,8 @@ import { SlideAnviIntro } from "@/components/slides/slide-anvi-intro";
 import { Slide10AnviCase } from "@/components/slides/slide-10-anvi-case";
 import { SlideRadhiIntro } from "@/components/slides/slide-radhi-intro";
 import { Slide12RadhiCase } from "@/components/slides/slide-12-radhi-case";
+import { Slide13InteractiveStorytelling } from "@/components/slides/slide-13-interactive-storytelling";
+import { Slide14PlatformFit } from "@/components/slides/slide-14-platform-fit";
 import { Slide13WhyCandyAI } from "@/components/slides/slide-13-why-candy";
 import { SlideClose } from "@/components/slides/slide-close";
 
@@ -32,8 +34,10 @@ const slides = [
   Slide10AnviCase,         // 11. Anvi case study
   SlideRadhiIntro,         // 12. Radhi intro (with embedded Instagram)
   Slide12RadhiCase,        // 13. Radhi case study
-  Slide13WhyCandyAI,       // 14. Why CandyAI fit
-  SlideClose,              // 15. Closing with real contact
+  Slide13InteractiveStorytelling, // 14. Interactive / non-linear storytelling
+  Slide14PlatformFit,      // 15. Unreal / product feature contribution
+  Slide13WhyCandyAI,       // 16. Why CandyAI fit
+  SlideClose,              // 17. Closing with real contact
 ];
 
 function CurrentSlide() {

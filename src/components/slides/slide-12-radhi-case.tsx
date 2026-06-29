@@ -26,7 +26,7 @@ export function Slide12RadhiCase() {
     {
       phase: "Generate & Finish",
       items: [
-        "ComfyUI batch generation, 18+ content guardrails enforced locally",
+        "GPT2, Nano Banana, and Grok Imagine used for batch ideation and hero-frame generation",
         "Kling + Runway for motion; lip-sync via Seedance for talking beats",
         "DaVinci polish: grade, sound design, subtle VFX",
         "Delivery in platform-native aspect ratios (portrait + square + cinematic)",

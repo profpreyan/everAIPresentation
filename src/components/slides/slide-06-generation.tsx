@@ -60,30 +60,30 @@ const steps = [
 export function Slide06Generation() {
   return (
     <Slide variant="red-tint">
-      <div className="w-full">
+      <div className="flex h-full w-full flex-col justify-center">
         <div className="animate-fade-up">
           <SlideTag>Phase B · Generation Setup</SlideTag>
-          <SlideTitle className="mb-2">
+          <SlideTitle className="mb-2 text-3xl md:text-[2.6rem] lg:text-[3.2rem]">
             Build the <span className="red-gradient-text">cinematic spine.</span>
           </SlideTitle>
-          <p className="text-white/50 max-w-2xl text-base leading-relaxed mt-4">
+          <p className="mt-2 max-w-2xl text-[13px] leading-relaxed text-white/50">
             Steps 4–7. Where characters, worlds, and art direction are locked before a single
             generative frame is rendered. This phase is what separates consistent cinema from
             random pretty images.
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="mt-4 grid flex-1 grid-cols-1 gap-3 md:grid-cols-2">
           {steps.map((s, i) => {
             const Icon = s.icon;
             return (
               <div
                 key={s.num}
-                className={`neumorphic glow-border rounded-2xl p-6 animate-fade-up delay-${(i + 1) * 100} flex gap-5`}
+                className={`neumorphic glow-border flex gap-3 rounded-2xl p-4 animate-fade-up delay-${(i + 1) * 100}`}
               >
                 <div className="flex-shrink-0 flex flex-col items-center">
                   <span
-                    className="step-badge w-12 h-12 rounded-xl flex items-center justify-center font-display text-2xl text-white mb-3"
+                    className="step-badge mb-2 flex h-9 w-9 items-center justify-center rounded-xl font-display text-lg text-white"
                     style={{ fontFamily: "var(--font-display)" }}
                   >
                     {s.num}
@@ -91,20 +91,20 @@ export function Slide06Generation() {
                   <div className="w-[1px] flex-1 bg-gradient-to-b from-[#e11d2a]/40 to-transparent" />
                 </div>
                 <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-3">
-                    <Icon className="w-4 h-4 text-[#e11d2a]" />
+                  <div className="mb-2 flex items-center gap-2">
+                    <Icon className="h-3.5 w-3.5 text-[#e11d2a]" />
                     <h3
-                      className="font-display text-2xl text-white tracking-wide"
+                      className="font-display text-lg text-white tracking-wide"
                       style={{ fontFamily: "var(--font-display)" }}
                     >
                       {s.title}
                     </h3>
                   </div>
-                  <p className="text-white/60 text-sm leading-relaxed mb-4">{s.body}</p>
-                  <ul className="space-y-1.5 mb-4">
+                  <p className="mb-2 text-[12px] leading-relaxed text-white/60">{s.body}</p>
+                  <ul className="mb-2 space-y-1">
                     {s.bullets.map((b, j) => (
-                      <li key={j} className="flex items-start gap-2 text-xs text-white/70">
-                        <ArrowRight className="w-3 h-3 text-[#e11d2a]/70 mt-0.5 flex-shrink-0" />
+                      <li key={j} className="flex items-start gap-1.5 text-[10px] leading-relaxed text-white/70">
+                        <ArrowRight className="mt-0.5 h-3 w-3 flex-shrink-0 text-[#e11d2a]/70" />
                         <span>{b}</span>
                       </li>
                     ))}

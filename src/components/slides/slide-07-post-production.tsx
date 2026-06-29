@@ -54,46 +54,46 @@ export function Slide07PostProduction() {
           <SlideTitle className="mb-2">
             The loop, then <span className="red-gradient-text">the last 20%.</span>
           </SlideTitle>
-          <p className="text-white/50 max-w-2xl text-base leading-relaxed mt-4">
+          <p className="mt-2 max-w-2xl text-[13px] leading-relaxed text-white/50">
             Steps 8–10. Where the generative loop runs hot, then post-production turns AI footage
             into a releasable film.
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div className="mt-4 grid grid-cols-1 gap-3 lg:grid-cols-3">
           {steps.map((s, i) => {
             const Icon = s.icon;
             const isWide = i === 0;
             return (
               <div
                 key={s.num}
-                className={`${isWide ? "lg:col-span-1" : ""} glass glow-border rounded-2xl p-6 animate-fade-up delay-${(i + 1) * 100} relative`}
+                className={`${isWide ? "lg:col-span-1" : ""} glass glow-border relative rounded-2xl p-4 animate-fade-up delay-${(i + 1) * 100}`}
               >
-                <div className="flex items-center gap-3 mb-4">
+                <div className="mb-2 flex items-center gap-2.5">
                   <span
-                    className="step-badge w-10 h-10 rounded-xl flex items-center justify-center font-display text-xl text-white"
+                    className="step-badge flex h-8 w-8 items-center justify-center rounded-lg font-display text-base text-white"
                     style={{ fontFamily: "var(--font-display)" }}
                   >
                     {s.num}
                   </span>
-                  <Icon className="w-5 h-5 text-[#e11d2a]" />
+                  <Icon className="h-3.5 w-3.5 text-[#e11d2a]" />
                 </div>
                 <h3
-                  className="font-display text-2xl text-white tracking-wide mb-3"
+                  className="mb-2 font-display text-lg text-white tracking-wide"
                   style={{ fontFamily: "var(--font-display)" }}
                 >
                   {s.title}
                 </h3>
-                <p className="text-white/60 text-sm leading-relaxed mb-4">{s.body}</p>
-                <ul className="space-y-2 mb-5">
+                <p className="mb-2 text-[12px] leading-relaxed text-white/60">{s.body}</p>
+                <ul className="mb-3 space-y-1">
                   {s.bullets.map((b, j) => (
-                    <li key={j} className="flex items-start gap-2 text-xs text-white/70">
-                      <ArrowRight className="w-3 h-3 text-[#e11d2a]/70 mt-0.5 flex-shrink-0" />
+                    <li key={j} className="flex items-start gap-1.5 text-[10px] leading-relaxed text-white/70">
+                      <ArrowRight className="mt-0.5 h-3 w-3 flex-shrink-0 text-[#e11d2a]/70" />
                       <span>{b}</span>
                     </li>
                   ))}
                 </ul>
-                <div className="flex flex-wrap gap-1.5 pt-3 border-t border-white/5">
+                <div className="flex flex-wrap gap-1.5 border-t border-white/5 pt-3">
                   {s.tools.map((t) => (
                     <span
                       key={t}
@@ -109,9 +109,9 @@ export function Slide07PostProduction() {
         </div>
 
         {/* Output banner */}
-        <div className="mt-8 glass-red rounded-2xl p-5 flex items-center justify-center gap-4 animate-fade-up delay-500">
-          <Clapperboard className="w-5 h-5 text-[#e11d2a]" />
-          <span className="text-sm text-white/90 tracking-wide">
+        <div className="glass-red mt-4 flex items-center justify-center gap-2.5 rounded-2xl p-3 animate-fade-up delay-500">
+          <Clapperboard className="h-4 w-4 flex-shrink-0 text-[#e11d2a]" />
+          <span className="text-[11px] tracking-wide text-white/90 sm:text-xs">
             Final delivery: <span className="text-white font-semibold">4K HDR master</span> + SDR
             broadcast version + social cutdowns, all from the same Resolve timeline.
           </span>
